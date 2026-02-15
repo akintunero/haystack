@@ -1,0 +1,6 @@
+---
+upgrade:
+  - |
+    Removed the deprecated ``PipelineTemplate``, ``PredefinedPipeline`` and its options.
+    Users should switch to using Pipeline YAML files. See the
+    `serialization documentation <https://docs.haystack.deepset.ai/docs/serialization>`__ for details.
